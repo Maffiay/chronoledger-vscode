@@ -28,7 +28,7 @@ Works seamlessly in **VS Code, Cursor, Windsurf, Antigravity, VSCodium, and Kiro
 
 ## Free vs. Pro (One-Time Lifetime Key — No Subscriptions)
 
-| Capability | Free (Forever, No Login) | Pro (`$15` Solo / `$29` Team 5-Seat Lifetime) |
+| Capability | Free (Forever, No Login) | Pro Offline Lifetime (`¥108` / ~$15 Single · `¥198` / ~$27 All-5 Suite) |
 |---|---|---|
 | Automatic Project, File, Language & Git Branch Tracking | Included | Included |
 | Live Status Bar Timer & Idle / Sleep Clamping | Included | Included |
@@ -41,6 +41,13 @@ Works seamlessly in **VS Code, Cursor, Windsurf, Antigravity, VSCodium, and Kiro
 | **Client-Ready CSV Timesheet Export (Formula-Safe RFC-4180)** | — | **Included** |
 | **Print-Ready Standalone HTML Client Invoice & Timesheet Report** | — | **Included** |
 | **Offline Cryptographic Verification (ES256 P-256)** | — | **100% Offline, Never Phones Home** |
+
+### Get Your Offline ES256 Pro License (One-Time, Zero Subscriptions)
+
+- **[Single Tool Lifetime Pro License (`¥108` / ~$15 USD one-time — WeChat Pay / Alipay via mbd.pub)](https://mbd.pub/o/bread/YZaZmZ1ubQ==)** — enter your team name & email in the pre-checkout form to receive your signed offline `ES256` key for ChronoLedger (zero subscriptions, zero telemetry).
+- **[All-5 Full-Stack DevOps Pro Suite (`¥198` / ~$27 USD one-time — Save 63%)](https://mbd.pub/o/bread/YZaZmZ1vZA==)** — unlocks **BackupGrid + MetricGuard v1.1 + PayPageGuard + RunnerBillGuard + ChronoLedger** with lifetime offline ES256 keys.
+- **Global USD / PayPal / Invoice Buyers**: Prefer USD PayPal or a direct invoice? Email [`yao542223031@gmail.com`](mailto:yao542223031@gmail.com) with your name/team and selected license for direct offline `ES256` key fulfillment.
+- *(Optional Companion)*: Pair with the **[3-in-1 Engineering Audit AI Skills Pack (`¥79`)](https://mbd.pub/o/bread/YZaZmZ1rZw==)** (API Sunset Auditor + PR Security Gate + Unit-Test Scaffolder).
 
 ---
 
