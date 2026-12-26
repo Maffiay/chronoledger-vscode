@@ -1,0 +1,6 @@
+node_modules/
+*.vsix
+*.pem
+*.key
+.DS_Store
+Thumbs.db

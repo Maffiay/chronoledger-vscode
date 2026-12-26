@@ -1,0 +1,169 @@
+{
+  "name": "chronoledger",
+  "displayName": "ChronoLedger — Local Coding Time & Billable Timesheet Tracker",
+  "description": "100% local, zero-cloud, zero-daemon coding time tracker & freelance billable timesheet ledger. Automatic project, Git branch & language analytics with offline CSV/Invoice exports.",
+  "version": "1.0.0",
+  "publisher": "chronoledger-dev",
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "media/icon.png",
+  "engines": {
+    "vscode": "^1.85.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "time tracker",
+    "coding time",
+    "timesheet",
+    "billable hours",
+    "local time tracking",
+    "offline analytics",
+    "git branch",
+    "freelance invoice",
+    "developer metrics",
+    "privacy"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Maffiay/chronoledger-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Maffiay/chronoledger-vscode/issues"
+  },
+  "homepage": "https://github.com/Maffiay/chronoledger-vscode#readme",
+  "galleryBanner": {
+    "color": "#0b1120",
+    "theme": "dark"
+  },
+  "main": "./out/extension.js",
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "chronoledger",
+          "title": "ChronoLedger",
+          "icon": "media/activity-icon.svg"
+        }
+      ]
+    },
+    "views": {
+      "chronoledger": [
+        {
+          "type": "webview",
+          "id": "chronoledger.sidebarView",
+          "name": "Time & Billing Summary"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "chronoledger.openDashboard",
+        "title": "Open Local Time & Billing Dashboard",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.togglePause",
+        "title": "Pause / Resume Time Tracking",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.copyStandup",
+        "title": "Copy Markdown Standup Summary",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.exportCsv",
+        "title": "Export Client Timesheet CSV (Pro)",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.exportInvoice",
+        "title": "Export Print-Ready Client Invoice HTML (Pro)",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.importJsonExport",
+        "title": "Import JSON Time-Tracker Data Export",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.estimateFromGit",
+        "title": "Estimate Past Sessions from Local Git Log",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.exportBackup",
+        "title": "Export Full Local JSON Ledger Backup",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.activatePro",
+        "title": "Activate Pro License Key (Offline)",
+        "category": "ChronoLedger"
+      },
+      {
+        "command": "chronoledger.clearLicense",
+        "title": "Deactivate Pro License Key",
+        "category": "ChronoLedger"
+      }
+    ],
+    "configuration": {
+      "title": "ChronoLedger",
+      "properties": {
+        "chronoledger.idleTimeoutMinutes": {
+          "type": "number",
+          "default": 5,
+          "minimum": 1,
+          "maximum": 60,
+          "description": "Minutes of editor inactivity before automatically pausing active time accumulation."
+        },
+        "chronoledger.dailyGoalMinutes": {
+          "type": "number",
+          "default": 240,
+          "minimum": 15,
+          "maximum": 960,
+          "description": "Daily deep-coding target in minutes shown on the dashboard progress ring."
+        },
+        "chronoledger.defaultCurrency": {
+          "type": "string",
+          "default": "USD",
+          "enum": [
+            "USD",
+            "CNY",
+            "EUR",
+            "GBP",
+            "JPY"
+          ],
+          "description": "Default currency for freelance hourly billing calculations and invoices."
+        },
+        "chronoledger.roundingMinutes": {
+          "type": "number",
+          "default": 0,
+          "enum": [
+            0,
+            15,
+            30
+          ],
+          "description": "Billable time rounding increment in minutes (0 = exact, 15 = quarter-hour, 30 = half-hour)."
+        },
+        "chronoledger.showStatusBar": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show live today coding timer and active Git branch in the editor status bar."
+        },
+        "chronoledger.anonymizeFilePaths": {
+          "type": "boolean",
+          "default": false,
+          "description": "Store only file extensions and project names instead of relative file paths in the local NDJSON ledger."
+        }
+      }
+    }
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
