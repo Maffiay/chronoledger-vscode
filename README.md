@@ -2,7 +2,7 @@
 
 **Track coding hours by project, Git branch, and language — 100% offline on your machine. No account login, no cloud servers, no persistent background daemon, no $14/month subscription.**
 
-Works seamlessly in **VS Code, Cursor, Windsurf, Antigravity, VSCodium, and Kiro** (published on Open VSX & VS Code Marketplace).
+Works seamlessly in **VS Code, Cursor, Windsurf, Antigravity, VSCodium, and Kiro**. Install directly via `.vsix` from [GitHub Releases v1.0.0](https://github.com/Maffiay/chronoledger-vscode/releases/tag/v1.0.0) (VS Code Marketplace & Open VSX listing pending).
 
 ---
 
@@ -46,7 +46,7 @@ Works seamlessly in **VS Code, Cursor, Windsurf, Antigravity, VSCodium, and Kiro
 
 ## Quick Start
 
-1. Install **ChronoLedger** and keep coding — your live session timer appears in the status bar immediately.
+1. Install **ChronoLedger** directly via the `.vsix` package from [GitHub Releases v1.0.0](https://github.com/Maffiay/chronoledger-vscode/releases/tag/v1.0.0) (`Extensions → ⋯ → Install from VSIX...`) and keep coding — your live session timer appears in the status bar immediately.
 2. Click the **ChronoLedger** icon in the Activity Bar or run `ChronoLedger: Open Local Time & Billing Dashboard` (`Ctrl+Shift+P` / `Cmd+Shift+P`).
 3. Click **Import JSON Export** or **Estimate from Git Log** to populate historical insight immediately, or click **Demo Preview** to explore every chart before your first full day.
 4. Freelancing for clients? Set your hourly rate per project and export a clean **CSV Timesheet** or **Print-Ready HTML Invoice** in one click.
